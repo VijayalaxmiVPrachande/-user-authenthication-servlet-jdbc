@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #74ebd5, #ACB6E5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .form-container {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        width: 300px;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    input[type="submit"] {
+        background-color: #2196F3;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #1976D2;
+    }
+
+    .register-link {
+        margin-top: 15px;
+        display: block;
+        text-decoration: none;
+        color: #555;
+        font-size: 14px;
+    }
+
+    .register-link:hover {
+        color: #000;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Login</h2>
+
+    <form action="/servlets-jdbc-practice/login-user" method="post">
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <input type="password" name="password" placeholder="Enter your password" required>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <!-- Link to Register Page -->
+    <a href="register.html" class="register-link">
+        Don't have an account? Register
+    </a>
+</div>
+
+</body>
+</html>
